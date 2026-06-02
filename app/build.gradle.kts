@@ -3,7 +3,7 @@ plugins {
 }
 
 android {
-    namespace = "com.example.myapplication"
+    namespace = "com.velotric.demo"
     buildToolsVersion = "36.1.0"
     compileSdk {
         version = release(36) {
@@ -12,7 +12,7 @@ android {
     }
 
     defaultConfig {
-        applicationId = "com.example.myapplication"
+        applicationId = "com.velotric.demo"
         minSdk = 24
         targetSdk = 36
         versionCode = 1
